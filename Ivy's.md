@@ -9,7 +9,7 @@ Prototypes:
 [ActivityPublication](https://github.com/littlebugivy/GraphicDesign/blob/master/%E6%B4%BB%E5%8A%A8%E5%8F%91%E5%B8%83.pdf) 
 [ActivityService](https://github.com/littlebugivy/GraphicDesign/blob/master/%E6%B4%BB%E5%8A%A8%E6%9C%8D%E5%8A%A1.pdf)  
 
-## Icons & Logos
+## Logos
 ![](https://github.com/littlebugivy/GraphicDesign/blob/master/Screen%20Shot%202016-07-12%20at%2001.10.39.png)
 ![](https://github.com/littlebugivy/GraphicDesign/blob/master/%E5%B8%83%E6%A0%87.jpg)
 ![](https://github.com/littlebugivy/GraphicDesign/blob/master/%E7%AC%AC%E4%B9%9D%E7%BB%84logo%20copy.png)
