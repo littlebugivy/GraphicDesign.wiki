@@ -26,10 +26,16 @@ Prototypes:
 ![](https://github.com/littlebugivy/GraphicDesign/blob/master/20150408_openday%E5%88%9B%E8%A1%8C%E6%B5%B7%E6%8A%A5_%E6%9E%97%E6%A2%A6%E8%9D%B6v4.jpg)
 
 ![](https://github.com/littlebugivy/GraphicDesign/blob/master/Screen%20Shot%202016-07-12%20at%2001.58.17.png)
-
-## Others...
+## Flyers
 ![](https://github.com/littlebugivy/GraphicDesign/blob/master/Screen%20Shot%202016-07-12%20at%2000.27.26.png)
+
+![](https://github.com/littlebugivy/GraphicDesign/blob/master/Screen%20Shot%202016-07-12%20at%2002.02.50.png)
+![](https://github.com/littlebugivy/GraphicDesign/blob/master/Screen%20Shot%202016-07-12%20at%2002.01.22.png)  
+
+## Others...  
 ![](https://github.com/littlebugivy/GraphicDesign/blob/master/20141024_slogan%E8%93%9D%E8%89%B2%E7%89%88_%E6%9E%97%E6%A2%A6%E8%9D%B6v3.jpg)
+
+
 ![](https://github.com/littlebugivy/GraphicDesign/blob/master/20141024_%E6%B8%85%E6%96%B0%E7%89%88_%E6%9E%97%E6%A2%A6%E8%9D%B6v3.jpg)
 ![](https://github.com/littlebugivy/GraphicDesign/blob/master/20141024_%E9%BB%91%E8%89%B2%E7%AE%80%E7%BA%A6%E7%89%88_%E6%9E%97%E6%A2%A6%E8%9D%B6v1.jpg)
 ![](https://github.com/littlebugivy/GraphicDesign/blob/master/20141024_%E7%99%BD%E8%89%B2_%E6%9E%97%E6%A2%A6%E8%9D%B6v1.jpg)
@@ -38,9 +44,4 @@ Prototypes:
 
 ## KeyNoteFun
 [demo](https://github.com/littlebugivy/GraphicDesign/blob/master/20150222_part3_%E6%9E%97%E6%A2%A6%E8%9D%B6v1.key)
-
-
-
-
-
 
